@@ -1,0 +1,1 @@
+paris_temp = get_weather(48.85, 2.35
